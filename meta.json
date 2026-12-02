@@ -1,0 +1,211 @@
+{
+ "id": "w304",
+ "repo": "raisanyosenseibokuseki",
+ "repository": "https://github.com/boku-kai/raisanyosenseibokuseki",
+ "title": "頼山陽先生墨蹟",
+ "writer": "頼山陽",
+ "script": "",
+ "era": "江戸後期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853259",
+   "title": "頼山陽先生墨蹟",
+   "year": 1911,
+   "source": "https://dl.ndl.go.jp/pid/853259",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853259/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853259/images/001.jpg",
+     "thumb": "ndl/853259/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000001",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      224,
+      248,
+      4616,
+      2152
+     ]
+    },
+    {
+     "file": "ndl/853259/images/002.jpg",
+     "thumb": "ndl/853259/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000002",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      232,
+      232,
+      4632,
+      2160
+     ]
+    },
+    {
+     "file": "ndl/853259/images/003.jpg",
+     "thumb": "ndl/853259/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000003",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      224,
+      4784,
+      2168
+     ]
+    },
+    {
+     "file": "ndl/853259/images/004.jpg",
+     "thumb": "ndl/853259/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000004",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      232,
+      4760,
+      2168
+     ]
+    },
+    {
+     "file": "ndl/853259/images/005.jpg",
+     "thumb": "ndl/853259/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000005",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      224,
+      4744,
+      2160
+     ]
+    },
+    {
+     "file": "ndl/853259/images/006.jpg",
+     "thumb": "ndl/853259/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000006",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      224,
+      4736,
+      2160
+     ]
+    },
+    {
+     "file": "ndl/853259/images/007.jpg",
+     "thumb": "ndl/853259/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000007",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      160,
+      224,
+      4632,
+      2192
+     ]
+    },
+    {
+     "file": "ndl/853259/images/008.jpg",
+     "thumb": "ndl/853259/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000008",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      168,
+      240,
+      4640,
+      2176
+     ]
+    },
+    {
+     "file": "ndl/853259/images/009.jpg",
+     "thumb": "ndl/853259/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000009",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      240,
+      4720,
+      2176
+     ]
+    },
+    {
+     "file": "ndl/853259/images/010.jpg",
+     "thumb": "ndl/853259/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000010",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      240,
+      4720,
+      2160
+     ]
+    },
+    {
+     "file": "ndl/853259/images/011.jpg",
+     "thumb": "ndl/853259/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000011",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      168,
+      248,
+      4632,
+      2168
+     ]
+    },
+    {
+     "file": "ndl/853259/images/012.jpg",
+     "thumb": "ndl/853259/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000012",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      160,
+      256,
+      4616,
+      2176
+     ]
+    },
+    {
+     "file": "ndl/853259/images/013.jpg",
+     "thumb": "ndl/853259/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/853259/R0000013",
+     "width": 4981,
+     "height": 2653,
+     "rect": [
+      96,
+      260,
+      4664,
+      2200
+     ]
+    }
+   ]
+  }
+ ]
+}
